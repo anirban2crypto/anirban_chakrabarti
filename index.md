@@ -40,15 +40,43 @@ description: "Researcher in applied cryptography: threshold cryptography, accoun
 
 <div class="research-card" markdown="1">
 
+### Stateful LLM Guardrails without Surveillance via Anonymous Risk Token
+
+**A. Chakrabarti, S. Dziembowski, A. Mondal**
+
+[IACR ePrint 2026/3046](https://eprint.iacr.org/2026/3046) (preprint)
+
+- Guardrails for AI chatbots that catch multi-turn jailbreaks, where a harmful request is built up slowly over many harmless-looking messages
+- Keeps the short memory a guardrail needs on the user's side as an anonymous token, so the provider never builds a profile of the user
+- Brings privacy-preserving cryptography to AI safety
+
+</div>
+
+<div class="research-card" markdown="1">
+
+### BMuSig-L: Blind Multi-Signature from Lattice
+
+**A. Chakrabarti, M. Dey, N. Dey, A. Dutta, S. Samajder**
+
+[IACR ePrint 2026/2894](https://eprint.iacr.org/2026/2894) (preprint)
+
+- Lets a group of signers jointly sign a message without seeing what they sign, as needed for private digital cash, anonymous credentials and e-voting
+- Follows the MuSig approach: the group produces one compact signature, checked against one combined public key
+- Built on lattices for post-quantum security, using homomorphic encryption
+
+</div>
+
+<div class="research-card" markdown="1">
+
 ### Traceable Threshold Batch Encryption with Applications to Enhancing Mempool Privacy
 
 **A. Chakrabarti, M. Maitra, A. Mondal**
 
 [ACM ASIACCS 2026](https://dl.acm.org/doi/10.1145/3779208.3805977)
 
-- Developed a traceable threshold batch encryption scheme for enhancing mempool privacy in blockchain systems
-- Designed accountability mechanisms for identifying misbehaving parties in threshold decryption
-- Implemented and benchmarked a prototype in Rust
+- Keeps blockchain transactions sealed until their order is fixed, so nobody can read them early and jump ahead (front-running)
+- Opens a whole block of transactions at once, so the cost stays low as traffic grows
+- If the group holding the decryption key colludes to leak it, the culprits can be identified and held accountable
 
 </div>
 
@@ -60,9 +88,9 @@ description: "Researcher in applied cryptography: threshold cryptography, accoun
 
 [ACM CCS 2025](https://dl.acm.org/doi/10.1145/3719027.3765099), pp. 1769--1783
 
-- Developed a threshold traitor tracing scheme for encrypted mempools, private voting, and sealed-bid auctions
-- Designed accountability mechanisms to identify misbehavior when parties compromise private keys
-- Implemented and benchmarked a prototype in Go
+- Encrypted mempools, private voting and sealed-bid auctions rely on a committee that can only open data together
+- If committee members secretly collude to build a decryption tool, it can be traced back to them
+- Members join with a simple, "silent" setup: no rounds of coordination between them
 
 </div>
 
@@ -74,9 +102,9 @@ description: "Researcher in applied cryptography: threshold cryptography, accoun
 
 [ACM CCSW 2025](https://dl.acm.org/doi/10.1145/3733812.3765537), pp. 80--94
 
-- Proposed a secure deduplication system preserving uniqueness in similar files while eliminating cloud storage redundancy
-- Implemented constructions in C++, Python, and Shell
-- Validated on real-world datasets (images and genomic data)
+- Cloud storage saves space by keeping one copy of duplicate files; we extend this to near-duplicates, such as similar photos
+- Works on encrypted files, so storage is saved without the cloud seeing their contents
+- Tested on real images and genomic data
 
 </div>
 
