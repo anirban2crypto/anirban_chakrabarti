@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Anirban Chakrabarti"
-description: "Researcher in applied cryptography: threshold cryptography, accountability, post-quantum signatures and zero-knowledge proofs. Postdoctoral researcher at the University of Warsaw; PhD from IISc Bangalore."
+description: "Researcher in applied cryptography: AI security, blockchain privacy and post-quantum cryptography. Postdoctoral researcher at the University of Warsaw; PhD from IISc Bangalore."
 ---
 
 <section id="about" class="hero-section">
@@ -18,7 +18,7 @@ description: "Researcher in applied cryptography: threshold cryptography, accoun
         Advisor: <a href="https://www.csa.iisc.ac.in/~bhavana/" target="_blank" rel="noopener noreferrer">Prof. Bhavana Kanukurthi</a>
       </p>
       <p class="profile-summary">
-        My research is in applied cryptography: designing secure, efficient and accountable cryptographic systems that bridge theoretical foundations and real-world deployment. My work covers threshold cryptography, traitor tracing and accountability, mempool privacy, post-quantum signatures, and zero-knowledge proofs for ML inference.
+        My research is in applied cryptography: designing secure, efficient and accountable systems that bridge theoretical foundations and real-world deployment, with a focus on three areas.
       </p>
       <p class="profile-summary">
         <strong>Career path:</strong>
@@ -31,6 +31,24 @@ description: "Researcher in applied cryptography: threshold cryptography, accoun
       </p>
       {% include social.html %}
     </div>
+  </div>
+
+  <div class="focus-areas">
+    <a class="focus-card" href="#research">
+      <i class="fas fa-shield-halved" aria-hidden="true"></i>
+      <span class="focus-title">AI Security</span>
+      <span class="focus-text">Privacy-preserving guardrails against multi-turn jailbreaks; zero-knowledge proofs for ML inference</span>
+    </a>
+    <a class="focus-card" href="#research">
+      <i class="fas fa-cubes" aria-hidden="true"></i>
+      <span class="focus-title">Blockchain Privacy</span>
+      <span class="focus-text">Encrypted mempools against front-running; threshold cryptography with traitor tracing and accountability</span>
+    </a>
+    <a class="focus-card" href="#research">
+      <i class="fas fa-atom" aria-hidden="true"></i>
+      <span class="focus-title">Post-Quantum Cryptography</span>
+      <span class="focus-text">Lattice-based signatures, including blind multi-signatures for privacy-preserving applications</span>
+    </a>
   </div>
 </section>
 

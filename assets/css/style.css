@@ -417,6 +417,50 @@ footer {
   margin-top: 1.5em;
 }
 
+/* === Focus areas (hero) === */
+.focus-areas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1em;
+  margin-top: 1.8em;
+}
+
+.focus-card,
+.focus-card:hover {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  padding: 1em 1.1em;
+  background: #f4f8fb;
+  border: 1px solid #d6e2ec;
+  border-top: 4px solid #1a5276;
+  border-radius: 4px;
+  color: #444;
+  text-decoration: none;
+  border-bottom-color: #d6e2ec;
+}
+
+.focus-card:hover {
+  background: #eaf2f8;
+}
+
+.focus-card i {
+  font-size: 1.5em;
+  color: #1a5276;
+}
+
+.focus-title {
+  font-size: 1.1em;
+  line-height: 1.3;
+  font-weight: bold;
+  color: #1a5276;
+}
+
+.focus-text {
+  font-size: 0.88em;
+  line-height: 1.55;
+}
+
 /* === Responsive === */
 @media (max-width: 600px) {
   .profile-container {
@@ -438,7 +482,8 @@ footer {
     font-size: 1.5em;
   }
 
-  .skills-grid {
+  .skills-grid,
+  .focus-areas {
     grid-template-columns: 1fr;
   }
 
